@@ -100,18 +100,11 @@ class DashboardPage extends GetView<DashboardController> {
                 );
               }),
               SizedBox(height: 24.w),
-              Row(
-                children: [
-                  Text(
-                    'Resumen de ventas',
-                    style: AppTextStyles.base.label100.heavy,
-                  ),
-                  Text(
-                    ' (últimos 7 días)',
-                    style: AppTextStyles.base.label100.light,
-                  ),
-                ],
+              Text(
+                'Resumen de ventas de la semana',
+                style: AppTextStyles.base.label100.heavy,
               ),
+
               LineChartSample2(dayValues: controller.dayValues),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -128,7 +121,10 @@ class DashboardPage extends GetView<DashboardController> {
                     onTap: () => Get.toNamed(Routes.platos),
                   ),
                   SectionSelectorWidget(
-                    gradientColors: [AppColors.success500, AppColors.success700],
+                    gradientColors: [
+                      AppColors.success500,
+                      AppColors.success700,
+                    ],
                     iconColor: AppColors.success700,
                     icon: Icons.analytics,
                     title: 'Ver Ventas',
@@ -142,7 +138,10 @@ class DashboardPage extends GetView<DashboardController> {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   SectionSelectorWidget(
-                    gradientColors: [AppColors.warning500, AppColors.warning800],
+                    gradientColors: [
+                      AppColors.warning500,
+                      AppColors.warning800,
+                    ],
                     iconColor: AppColors.warning800,
                     icon: Icons.kitchen,
                     title: 'Ver Productos',
